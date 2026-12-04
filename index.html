@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Minimale – Menuja</title>
+<style>
+:root{--bg:#14110f;--card:#1e1915;--ink:#f3ebe0;--mute:#a69a8a;--gold:#d4a85f;--line:#33291f;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:radial-gradient(ellipse at top,#2a2019 0,var(--bg) 55%);background-color:var(--bg);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.4}
+header{text-align:center;padding:44px 20px 24px}
+.logo{font-size:34px;letter-spacing:.35em;color:var(--gold);margin:0;font-weight:400}
+.sub{color:var(--mute);font-size:13px;letter-spacing:.25em;text-transform:uppercase;margin-top:8px}
+.orn{color:var(--gold);margin:14px 0 0;letter-spacing:.6em;font-size:12px}
+nav{position:sticky;top:0;z-index:5;display:flex;gap:8px;overflow-x:auto;padding:12px 16px;background:rgba(20,17,15,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:none;color:var(--ink);text-decoration:none;font:600 13px system-ui,sans-serif;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--card)}
+nav a:active{background:var(--gold);color:#14110f}
+main{max-width:640px;margin:0 auto;padding:8px 18px 40px}
+section{margin-top:30px}
+h2{font-weight:400;color:var(--gold);font-size:22px;letter-spacing:.12em;text-transform:uppercase;margin:0 0 4px;display:flex;align-items:center;gap:10px}
+h2::after{content:"";flex:1;height:1px;background:var(--line)}
+.item{display:flex;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px dashed var(--line)}
+.item b{font-weight:600;font-size:17px;display:block}
+.item small{color:var(--mute);font:13px system-ui,sans-serif}
+.p{color:var(--gold);font:600 16px system-ui,sans-serif;white-space:nowrap}
+footer{text-align:center;color:var(--mute);font:13px system-ui,sans-serif;padding:10px 20px 40px}
+footer a{color:var(--gold);text-decoration:none}
+</style>
+</head>
+<body>
+<header>
+  <h1 class="logo">MINIMALE</h1>
+  <div class="sub">Bar · Prizren · Est. 2019</div>
+  <div class="orn">✦ ✦ ✦</div>
+</header>
+<nav>
+  <a href="#kafe">Kafe</a><a href="#ftohta">Të Ftohta</a><a href="#koktej">Koktej</a><a href="#alkool">Alkool</a><a href="#pije">Pije</a><a href="#embelsira">Ëmbëlsira</a><a href="#snack">Snacks</a>
+</nav>
+<main>
+<section id="kafe"><h2>Kafe</h2>
+  <div class="item"><div><b>Espresso</b></div><span class="p">1.00€</span></div>
+  <div class="item"><div><b>Espresso Macchiato</b></div><span class="p">1.20€</span></div>
+  <div class="item"><div><b>Kafe Americano</b></div><span class="p">1.50€</span></div>
+  <div class="item"><div><b>Cappuccino</b></div><span class="p">1.80€</span></div>
+  <div class="item"><div><b>Latte Macchiato</b></div><span class="p">2.00€</span></div>
+  <div class="item"><div><b>Flat White</b></div><span class="p">2.20€</span></div>
+  <div class="item"><div><b>Çaj</b><small>Mal, jeshil, frutash</small></div><span class="p">1.50€</span></div>
+  <div class="item"><div><b>Çokollatë e Nxehtë</b></div><span class="p">2.50€</span></div>
+</section>
+
+<section id="ftohta"><h2>Të Ftohta</h2>
+  <div class="item"><div><b>Iced Latte</b></div><span class="p">2.50€</span></div>
+  <div class="item"><div><b>Iced Americano</b></div><span class="p">2.00€</span></div>
+  <div class="item"><div><b>Frappe</b></div><span class="p">2.50€</span></div>
+  <div class="item"><div><b>Limonadë Shtëpie</b><small>Limon, nenexhik, akull</small></div><span class="p">2.50€</span></div>
+  <div class="item"><div><b>Ice Tea</b><small>Pjeshkë ose limon</small></div><span class="p">2.00€</span></div>
+  <div class="item"><div><b>Smoothie Frutash</b></div><span class="p">3.50€</span></div>
+  <div class="item"><div><b>Milkshake</b><small>Çokollatë, vanilje, luleshtrydhe</small></div><span class="p">3.00€</span></div>
+</section>
+
+<section id="koktej"><h2>Koktej</h2>
+  <div class="item"><div><b>Aperol Spritz</b><small>Aperol, prosecco, sodë, portokall</small></div><span class="p">5.50€</span></div>
+  <div class="item"><div><b>Mojito</b><small>Rum, limetë, nenexhik, sodë</small></div><span class="p">5.00€</span></div>
+  <div class="item"><div><b>Negroni</b><small>Gin, Campari, vermut</small></div><span class="p">6.00€</span></div>
+  <div class="item"><div><b>Old Fashioned</b><small>Bourbon, sheqer, bitter</small></div><span class="p">6.50€</span></div>
+  <div class="item"><div><b>Espresso Martini</b><small>Vodka, kafe, liker kafeje</small></div><span class="p">6.00€</span></div>
+  <div class="item"><div><b>Margarita</b><small>Tequila, triple sec, limetë</small></div><span class="p">5.50€</span></div>
+  <div class="item"><div><b>Gin Tonic</b></div><span class="p">5.00€</span></div>
+</section>
+
+<section id="alkool"><h2>Birra &amp; Verë</h2>
+  <div class="item"><div><b>Birra Peja</b><small>0.33L</small></div><span class="p">2.00€</span></div>
+  <div class="item"><div><b>Birra e Importuar</b><small>0.33L</small></div><span class="p">3.00€</span></div>
+  <div class="item"><div><b>Birra Craft</b><small>0.33L</small></div><span class="p">3.50€</span></div>
+  <div class="item"><div><b>Verë e Kuqe / e Bardhë</b><small>Gotë</small></div><span class="p">3.00€</span></div>
+  <div class="item"><div><b>Verë – Shishe</b></div><span class="p">16.00€</span></div>
+  <div class="item"><div><b>Raki</b><small>Rrush ose dardhë</small></div><span class="p">2.00€</span></div>
+  <div class="item"><div><b>Whisky · Vodka · Gin · Rum</b><small>Porcion 4cl</small></div><span class="p">nga 3.50€</span></div>
+</section>
+
+<section id="pije"><h2>Pije Freskuese</h2>
+  <div class="item"><div><b>Coca-Cola / Fanta / Sprite</b></div><span class="p">1.80€</span></div>
+  <div class="item"><div><b>Lëng Frutash</b></div><span class="p">2.00€</span></div>
+  <div class="item"><div><b>Red Bull</b></div><span class="p">3.00€</span></div>
+  <div class="item"><div><b>Ujë</b><small>Natyral ose me gaz</small></div><span class="p">1.00€</span></div>
+</section>
+
+<section id="embelsira"><h2>Ëmbëlsira</h2>
+  <div class="item"><div><b>Cheesecake</b></div><span class="p">3.50€</span></div>
+  <div class="item"><div><b>Tiramisu</b></div><span class="p">3.50€</span></div>
+  <div class="item"><div><b>Pancakes</b><small>Çokollatë, banane ose mjaltë</small></div><span class="p">3.50€</span></div>
+  <div class="item"><div><b>Waffle</b></div><span class="p">4.00€</span></div>
+  <div class="item"><div><b>Kroasant me Çokollatë</b></div><span class="p">1.80€</span></div>
+</section>
+
+<section id="snack"><h2>Snacks</h2>
+  <div class="item"><div><b>Sanduiç Klasik</b><small>Djathë, mish të ftohtë, perime</small></div><span class="p">3.50€</span></div>
+  <div class="item"><div><b>Tost</b></div><span class="p">2.50€</span></div>
+  <div class="item"><div><b>Pjatë me Djathëra</b></div><span class="p">6.00€</span></div>
+  <div class="item"><div><b>Patate të Skuqura</b></div><span class="p">2.50€</span></div>
+  <div class="item"><div><b>Kikirikë / Çipsa</b></div><span class="p">1.50€</span></div>
+</section>
+</main>
+<footer>
+  Çmimet janë në Euro (€) · Mirë se erdhët në Minimale ✦<br>
+  <a href="https://www.instagram.com/miniimale" target="_blank" rel="noopener">@miniimale në Instagram</a>
+</footer>
+</body>
+</html>
